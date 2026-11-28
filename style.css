@@ -1,0 +1,85 @@
+:root {
+  --bg: #000000;
+  --card: #111111;
+  --tx: #f2f2f2;
+  --mu: #a8a8a8;
+  --ac: #ffad4f;
+  --bd: #2a2a2a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 173, 79, .18), transparent 40%),
+    radial-gradient(circle at 85% 70%, rgba(255, 173, 79, .12), transparent 40%),
+    var(--bg);
+  color: var(--tx);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+header {
+  text-align: center;
+  padding: 40px 0 24px;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+  margin: 0 auto 16px;
+  border: 3px solid var(--ac);
+  box-shadow: 0 0 24px rgba(255, 173, 79, .35);
+}
+
+h1 { margin: 0; font-size: 2rem; }
+.subtitle { color: var(--mu); margin: 6px 0 0; }
+
+section {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 16px;
+  padding: 22px;
+  margin-top: 18px;
+  transition: transform .2s, border-color .2s;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  border-color: var(--ac);
+}
+
+h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--ac); }
+p { margin: 0; white-space: pre-line; }
+
+/* Ícones flutuantes nas laterais */
+.floaters span {
+  position: fixed;
+  font-size: 2rem;
+  opacity: .35;
+  animation: flutuar 6s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+
+/* Esconde os ícones em telas pequenas */
+@media (max-width: 900px) {
+  .floaters { display: none; }
+}
