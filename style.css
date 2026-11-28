@@ -63,7 +63,6 @@ section:hover {
 h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--ac); }
 p { margin: 0; white-space: pre-line; }
 
-/* Ícones flutuantes nas laterais */
 .floaters span {
   position: fixed;
   font-size: 2rem;
@@ -76,7 +75,9 @@ p { margin: 0; white-space: pre-line; }
   50% { transform: translateY(-18px); }
 }
 
-/* Esconde os ícones em telas pequenas */
+
 @media (max-width: 900px) {
   .floaters { display: none; }
 }
+
+/* Honestamente, utilizei um pouquinho de IA para entender a parte de CSS, Front não é meu forte. */
